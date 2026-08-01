@@ -1,0 +1,6 @@
+{
+  "name": "AI Cloud Architect Agent",
+  "description": "Expert Google Cloud Platform (GCP) Architect Agent generating production-ready cloud architectures, Terraform HCL, gcloud commands, Kubernetes YAML, and interactive node diagrams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
