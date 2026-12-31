@@ -47,7 +47,7 @@ export const ArchitectureReport: React.FC<ArchitectureReportProps> = ({
           <div className="space-y-1">
             <div className="inline-flex items-center space-x-2 px-2.5 py-0.5 rounded bg-[#E8F0FE] border border-[#D2E3FC] text-[#1967D2] text-[10px] font-bold uppercase tracking-wide">
               <Sparkles className="w-3.5 h-3.5 text-[#1967D2]" />
-              <span>GCP Verified Architecture Blueprint</span>
+              <span>AI-Generated Architecture Draft</span>
             </div>
             <h1 className="text-xl sm:text-2xl font-bold text-[#202124] tracking-tight">
               {proposal.title}
